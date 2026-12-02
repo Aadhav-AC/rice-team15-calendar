@@ -57,21 +57,6 @@ X-RICESYNC-SOURCE:pdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Class day (evening classes)
-DTSTART;VALUE=DATE:20260810
-DTEND;VALUE=DATE:20260811
-DTSTAMP:20261202T204840Z
-UID:static-rs-339e362a3e2b0e@team15.ricesync
-SEQUENCE:0
-CATEGORIES:Class day
-DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
- lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
- schedule. (Source: Academic Calendar.pdf)
-LAST-MODIFIED:20261202T204840Z
-TRANSP:TRANSPARENT
-X-RICESYNC-SOURCE:pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Class day (evening classes)
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
 DTSTAMP:20261202T204840Z
