@@ -1,0 +1,3403 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RiceSync//Rice MBA Team 15 Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Canvas due dates\, Rice MBA (PMBA Evening 2028) academic cale
+ ndar and Team 15 events. Times are US Central.
+NAME:Rice MBA Team 15
+X-WR-CALNAME:Rice MBA Team 15
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:University closed: Independence Day
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+DTSTAMP:20261202T204840Z
+UID:static-rs-8809e4226b253d@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Launch (MBA program kickoff)
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260801
+DTSTAMP:20261202T204840Z
+UID:static-rs-17d221069f305c@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Launch
+DESCRIPTION: (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+DTSTAMP:20261202T204840Z
+UID:static-rs-339e362a3e2b0e@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+DTSTAMP:20261202T204840Z
+UID:static-rs-c701be63f3782a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+DTSTAMP:20261202T204840Z
+UID:static-rs-84b69f0b2c80b6@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+DTSTAMP:20261202T204840Z
+UID:static-rs-77c48865754646@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+DTSTAMP:20261202T204840Z
+UID:static-rs-99bf098ac5a3f8@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+DTSTAMP:20261202T204840Z
+UID:static-rs-341e52c0293725@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+DTSTAMP:20261202T204840Z
+UID:static-rs-4b5dbb904864b3@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+DTSTAMP:20261202T204840Z
+UID:static-rs-a763d82c5bb882@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: Labor Day
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+DTSTAMP:20261202T204840Z
+UID:static-rs-3cb055dfb95bcb@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+DTSTAMP:20261202T204840Z
+UID:static-rs-572c17f37257c4@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+DTSTAMP:20261202T204840Z
+UID:static-rs-c1c5f4a8454554@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+DTSTAMP:20261202T204840Z
+UID:static-rs-81602eed0db87d@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+DTSTAMP:20261202T204840Z
+UID:static-rs-082b2078b2b003@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+DTSTAMP:20261202T204840Z
+UID:static-rs-3f918bdfed1145@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+DTSTAMP:20261202T204840Z
+UID:static-rs-87a52116a9cb41@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+DTSTAMP:20261202T204840Z
+UID:static-rs-461ae8265baf4a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+DTSTAMP:20261202T204840Z
+UID:static-rs-2a74b28c9dcad0@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+DTSTAMP:20261202T204840Z
+UID:static-rs-716950b562d3ab@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+DTSTAMP:20261202T204840Z
+UID:static-rs-a1e4d00e51d945@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+DTSTAMP:20261202T204840Z
+UID:static-rs-affa5126eb84c7@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+DTSTAMP:20261202T204840Z
+UID:static-rs-017199e1b1c1b6@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+DTSTAMP:20261202T204840Z
+UID:static-rs-796261c2a0840d@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+DTSTAMP:20261202T204840Z
+UID:static-rs-ab4f7b7c4f290f@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+DTSTAMP:20261202T204840Z
+UID:static-rs-7670d18f447a57@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+DTSTAMP:20261202T204840Z
+UID:static-rs-8739dc5d7cd365@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+DTSTAMP:20261202T204840Z
+UID:static-rs-492454a64fa3f6@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+DTSTAMP:20261202T204840Z
+UID:static-rs-f94b6ef0ef6c07@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+DTSTAMP:20261202T204840Z
+UID:static-rs-1b4a5aed675478@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+DTSTAMP:20261202T204840Z
+UID:static-rs-53846cbd427a5a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Due: Final Presentation Self-Assessment [MGMP 594 002]
+DTSTART;TZID=America/Chicago:20261103T175900
+DTEND;TZID=America/Chicago:20261103T175900
+DTSTAMP:20261202T204840Z
+UID:canvas-assignment-545620@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Canvas due date
+DESCRIPTION:Canvas assignment/quiz/exam. Before completing the [Self-Asses
+ sment form] (https://canvas.rice.edu/courses/91081/files/7784287?wrap=1)\,
+  watch your team's final presentation video three times: once without soun
+ d\, once with sound but no visuals\, and once with both sound and visuals.
+  Reflect on your presentation. How\, if at all\, have your skills improved
+  since your benchmark presentation? Upload your file below. Use the follow
+ ing naming convention: "Last Name_First Name_SA_Final Presentation"
+LAST-MODIFIED:20261202T204840Z
+URL:https://canvas.rice.edu/calendar?include_contexts=course_91081&month=1
+ 1&year=2026#assignment_545620
+X-RICESYNC-SOURCE:canvas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+DTSTAMP:20261202T204840Z
+UID:static-rs-44a53b46c9dcef@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Due: Practice Midterm [MGMP 595002]
+DTSTART;TZID=America/Chicago:20261104T170000
+DTEND;TZID=America/Chicago:20261104T170000
+DTSTAMP:20261202T204840Z
+UID:canvas-assignment-551128@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Canvas due date
+DESCRIPTION:Canvas assignment/quiz/exam.
+LAST-MODIFIED:20261202T204840Z
+URL:https://canvas.rice.edu/calendar?include_contexts=course_93846&month=1
+ 1&year=2026#assignment_551128
+X-RICESYNC-SOURCE:canvas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Due: Week 7 Quiz [MGMP 595002]
+DTSTART;TZID=America/Chicago:20261104T220000
+DTEND;TZID=America/Chicago:20261104T220000
+DTSTAMP:20261202T204840Z
+UID:canvas-assignment-551660@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Canvas due date
+DESCRIPTION:Canvas assignment/quiz/exam. Use the pdf file Quiz_7_Multiple_
+ Regression.pdf for this quiz. (Go to Week-by-Week > Week_07 > Quiz_7.) You
+ r answers to some questions in the pdf file are not collected.
+LAST-MODIFIED:20261202T204840Z
+URL:https://canvas.rice.edu/calendar?include_contexts=course_93846&month=1
+ 1&year=2026#assignment_551660
+X-RICESYNC-SOURCE:canvas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Midterm [MGMP 595002]
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+DTSTAMP:20261202T204840Z
+UID:canvas-assignment-551127@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Canvas due date
+DESCRIPTION:Canvas assignment/quiz/exam.
+LAST-MODIFIED:20261202T204840Z
+URL:https://canvas.rice.edu/calendar?include_contexts=course_93846&month=1
+ 1&year=2026#assignment_551127
+X-RICESYNC-SOURCE:canvas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+DTSTAMP:20261202T204840Z
+UID:static-rs-d1b576a44e723d@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+DTSTAMP:20261202T204840Z
+UID:static-rs-ce683f6aeffe3f@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+DTSTAMP:20261202T204840Z
+UID:static-rs-adef5b96c8bd1a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+DTSTAMP:20261202T204840Z
+UID:static-rs-7f09001e562242@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Due: Antilles A and B [MGMP 540 002]
+DTSTART;TZID=America/Chicago:20261118T181500
+DTEND;TZID=America/Chicago:20261118T181500
+DTSTAMP:20261202T204840Z
+UID:canvas-assignment-526367@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Canvas due date
+DESCRIPTION:Canvas assignment/quiz/exam.
+LAST-MODIFIED:20261202T204840Z
+URL:https://canvas.rice.edu/calendar?include_contexts=course_93778&month=1
+ 1&year=2026#assignment_526367
+X-RICESYNC-SOURCE:canvas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Due: The Group Case [MGMP 595002]
+DTSTART;TZID=America/Chicago:20261118T220000
+DTEND;TZID=America/Chicago:20261118T220000
+DTSTAMP:20261202T204840Z
+UID:canvas-assignment-552938@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Canvas due date
+DESCRIPTION:Canvas assignment/quiz/exam.
+LAST-MODIFIED:20261202T204840Z
+URL:https://canvas.rice.edu/calendar?include_contexts=course_93846&month=1
+ 1&year=2026#assignment_552938
+X-RICESYNC-SOURCE:canvas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+DTSTAMP:20261202T204840Z
+UID:static-rs-29f9dda4d87759@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Due: Auction Vignettes [MGMP 540 002]
+DTSTART;TZID=America/Chicago:20261123T181500
+DTEND;TZID=America/Chicago:20261123T181500
+DTSTAMP:20261202T204840Z
+UID:canvas-assignment-526368@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Canvas due date
+DESCRIPTION:Canvas assignment/quiz/exam.
+LAST-MODIFIED:20261202T204840Z
+URL:https://canvas.rice.edu/calendar?include_contexts=course_93778&month=1
+ 1&year=2026#assignment_526368
+X-RICESYNC-SOURCE:canvas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Due: Ethyl [MGMP 540 002]
+DTSTART;TZID=America/Chicago:20261123T181500
+DTEND;TZID=America/Chicago:20261123T181500
+DTSTAMP:20261202T204840Z
+UID:canvas-assignment-526370@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Canvas due date
+DESCRIPTION:Canvas assignment/quiz/exam.
+LAST-MODIFIED:20261202T204840Z
+URL:https://canvas.rice.edu/calendar?include_contexts=course_93778&month=1
+ 1&year=2026#assignment_526370
+X-RICESYNC-SOURCE:canvas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: Thanksgiving break
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261128
+DTSTAMP:20261202T204840Z
+UID:static-rs-aec309ab895eaa@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+DTSTAMP:20261202T204840Z
+UID:static-rs-73979e411142d1@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+DTSTAMP:20261202T204840Z
+UID:static-rs-21f7146cd3c7cd@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Due: Week 10 Quiz [MGMP 595002]
+DTSTART;TZID=America/Chicago:20261202T220000
+DTEND;TZID=America/Chicago:20261202T220000
+DTSTAMP:20261202T204840Z
+UID:canvas-assignment-555610@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Canvas due date
+DESCRIPTION:Canvas assignment/quiz/exam. There is a PDF file and a dataset
+  associated with this quiz. Go to Files > Week-by-Week > Week_10 > Week_10
+ _Quiz You can work in teams but submit your answers individually.
+LAST-MODIFIED:20261202T204840Z
+URL:https://canvas.rice.edu/calendar?include_contexts=course_93846&month=1
+ 2&year=2026#assignment_555610
+X-RICESYNC-SOURCE:canvas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+DTSTAMP:20261202T204840Z
+UID:static-rs-120cc33d37d014@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261202T204840Z
+UID:static-rs-5a21bc23ebb267@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Due: Practice Final [MGMP 595002]
+DTSTART;TZID=America/Chicago:20261209T170000
+DTEND;TZID=America/Chicago:20261209T170000
+DTSTAMP:20261202T204840Z
+UID:canvas-assignment-555667@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Canvas due date
+DESCRIPTION:Canvas assignment/quiz/exam.
+LAST-MODIFIED:20261202T204840Z
+URL:https://canvas.rice.edu/calendar?include_contexts=course_93846&month=1
+ 2&year=2026#assignment_555667
+X-RICESYNC-SOURCE:canvas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Final Exam [MGMP 595002]
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+DTSTAMP:20261202T204840Z
+UID:canvas-assignment-555669@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Canvas due date
+DESCRIPTION:Canvas assignment/quiz/exam.
+LAST-MODIFIED:20261202T204840Z
+URL:https://canvas.rice.edu/calendar?include_contexts=course_93846&month=1
+ 2&year=2026#assignment_555669
+X-RICESYNC-SOURCE:canvas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semester end
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+DTSTAMP:20261202T204840Z
+UID:static-rs-ebd3622dc00b2c@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Semester end
+DESCRIPTION: (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: Christmas Day
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261202T204840Z
+UID:static-rs-b60098f0e28340@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: Winter recess
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261202T204840Z
+UID:static-rs-ddd1efba30748c@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: New Year's Day
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20261202T204840Z
+UID:static-rs-7009b8b2b272d8@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+DTSTAMP:20261202T204840Z
+UID:static-rs-bdbb43f3852e9a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 580 Marketing (Sec 2)
+DTSTART;TZID=America/Chicago:20270104T181500
+DTEND;TZID=America/Chicago:20270104T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-0828f121b189a0@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Borle\, Sharad. Room TBD in the PDF. (S
+ ource: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+DTSTAMP:20261202T204840Z
+UID:static-rs-c5ff66dc289231@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 574 Operations Management (Sec 2)
+DTSTART;TZID=America/Chicago:20270106T181500
+DTEND;TZID=America/Chicago:20270106T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-94dcf21c2031e9@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Kerimov\, Suleyman. Room TBD in the PDF
+ . (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+DTSTAMP:20261202T204840Z
+UID:static-rs-bdaa1d95c291a1@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 580 Marketing (Sec 2)
+DTSTART;TZID=America/Chicago:20270111T181500
+DTEND;TZID=America/Chicago:20270111T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-30598299ea7f6e@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Borle\, Sharad. Room TBD in the PDF. (S
+ ource: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+DTSTAMP:20261202T204840Z
+UID:static-rs-dd3452d86235b5@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 574 Operations Management (Sec 2)
+DTSTART;TZID=America/Chicago:20270113T181500
+DTEND;TZID=America/Chicago:20270113T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-455611f9853fc3@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Kerimov\, Suleyman. Room TBD in the PDF
+ . (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: Martin Luther King Jr. Day
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+DTSTAMP:20261202T204840Z
+UID:static-rs-41e4cf8e90ca02@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+DTSTAMP:20261202T204840Z
+UID:static-rs-2f1b923e674657@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 580 Marketing (Sec 2)
+DTSTART;TZID=America/Chicago:20270119T181500
+DTEND;TZID=America/Chicago:20270119T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-7d2199960f20c3@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Borle\, Sharad. Room TBD in the PDF. Mo
+ ved from Mon Jan 18 (university holiday) to Tuesday per the PDF footnote. 
+ (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+DTSTAMP:20261202T204840Z
+UID:static-rs-54a63e23265df0@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 574 Operations Management (Sec 2)
+DTSTART;TZID=America/Chicago:20270120T181500
+DTEND;TZID=America/Chicago:20270120T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-0656906211d08c@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Kerimov\, Suleyman. Room TBD in the PDF
+ . (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Communications Workshop (half day)
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DTSTAMP:20261202T204840Z
+UID:static-rs-448878bc57ed09@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Communications workshop
+DESCRIPTION:Red-outlined date on the Academic Calendar. Footnote 2: three 
+ half-day workshops in spring of year 1\, with online option\; times not gi
+ ven. [Date/details unverified - see PDF] (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 596 Strategic Business Communication II (term 1-2)
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270404
+DTSTAMP:20261202T204840Z
+UID:static-rs-6a418ed559c6d4@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Term span
+DESCRIPTION:Instructor: Moore\, Janet. Meeting days 'see calendar'\, time 
+ 'set by prof' - no class sessions listed in the PDF\; this is only the ter
+ m span. [Date/details unverified - see PDF] (Source: PMBAE 2028 Spring 27 
+ core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261202T204840Z
+UID:static-rs-fba1e2e06c9958@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 580 Marketing (Sec 2)
+DTSTART;TZID=America/Chicago:20270125T181500
+DTEND;TZID=America/Chicago:20270125T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-72bf49c53f85a9@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Borle\, Sharad. Room TBD in the PDF. (S
+ ource: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261202T204840Z
+UID:static-rs-ac1565b388c7b2@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 574 Operations Management (Sec 2)
+DTSTART;TZID=America/Chicago:20270127T181500
+DTEND;TZID=America/Chicago:20270127T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-b75459d6aea615@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Kerimov\, Suleyman. Room TBD in the PDF
+ . (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+DTSTAMP:20261202T204840Z
+UID:static-rs-a69777082ac173@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 580 Marketing (Sec 2)
+DTSTART;TZID=America/Chicago:20270201T181500
+DTEND;TZID=America/Chicago:20270201T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-87b3686d511b64@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Borle\, Sharad. Room TBD in the PDF. (S
+ ource: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+DTSTAMP:20261202T204840Z
+UID:static-rs-0822100bf15e2b@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 574 Operations Management (Sec 2)
+DTSTART;TZID=America/Chicago:20270203T181500
+DTEND;TZID=America/Chicago:20270203T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-b84276687bd2c4@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Kerimov\, Suleyman. Room TBD in the PDF
+ . (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Communications Workshop (half day)
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+DTSTAMP:20261202T204840Z
+UID:static-rs-0aa8f557dff56d@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Communications workshop
+DESCRIPTION:Red-outlined date on the Academic Calendar. Footnote 2: three 
+ half-day workshops in spring of year 1\, with online option\; times not gi
+ ven. [Date/details unverified - see PDF] (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+DTSTAMP:20261202T204840Z
+UID:static-rs-e6eede7dede7e4@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 580 Marketing (Sec 2)
+DTSTART;TZID=America/Chicago:20270208T181500
+DTEND;TZID=America/Chicago:20270208T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-6b0579c385dc93@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Borle\, Sharad. Room TBD in the PDF. (S
+ ource: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+DTSTAMP:20261202T204840Z
+UID:static-rs-12890f8afe040a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 574 Operations Management (Sec 2)
+DTSTART;TZID=America/Chicago:20270210T181500
+DTEND;TZID=America/Chicago:20270210T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-3b633aa7df6d43@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Kerimov\, Suleyman. Room TBD in the PDF
+ . (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Intensive Learning Experience (ILE)
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270214
+DTSTAMP:20261202T204840Z
+UID:static-rs-7ad36a457e57ea@team15.ricesync
+SEQUENCE:0
+CATEGORIES:ILE
+DESCRIPTION:Intensive Learning Experience. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+DTSTAMP:20261202T204840Z
+UID:static-rs-7ee9a3d056889d@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 580 Marketing (Sec 2)
+DTSTART;TZID=America/Chicago:20270215T181500
+DTEND;TZID=America/Chicago:20270215T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-5f97095686ce78@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Borle\, Sharad. Room TBD in the PDF. (S
+ ource: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+DTSTAMP:20261202T204840Z
+UID:static-rs-a5e76296f7784c@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 543 Finance (Sec 2)
+DTSTART;TZID=America/Chicago:20270217T181500
+DTEND;TZID=America/Chicago:20270217T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-cba506090c86ba@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Guttman-Kenney\, Benedict. Room TBD in 
+ the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+DTSTAMP:20261202T204840Z
+UID:static-rs-68519b1b86e80b@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 580 Marketing (Sec 2)
+DTSTART;TZID=America/Chicago:20270222T181500
+DTEND;TZID=America/Chicago:20270222T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-2b5ea3a7395efe@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Borle\, Sharad. Room TBD in the PDF. (S
+ ource: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+DTSTAMP:20261202T204840Z
+UID:static-rs-133d53878f691d@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 543 Finance (Sec 2)
+DTSTART;TZID=America/Chicago:20270224T181500
+DTEND;TZID=America/Chicago:20270224T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-a6b7d5ee5c3f1e@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Guttman-Kenney\, Benedict. Room TBD in 
+ the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Communications Workshop (half day)
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+DTSTAMP:20261202T204840Z
+UID:static-rs-d695559635f47e@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Communications workshop
+DESCRIPTION:Red-outlined date on the Academic Calendar. Footnote 2: three 
+ half-day workshops in spring of year 1\, with online option\; times not gi
+ ven. [Date/details unverified - see PDF] (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+DTSTAMP:20261202T204840Z
+UID:static-rs-39c4087caf84d5@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 580 Marketing (Sec 2)
+DTSTART;TZID=America/Chicago:20270301T181500
+DTEND;TZID=America/Chicago:20270301T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-cc46af1c0b0fb7@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Borle\, Sharad. Room TBD in the PDF. (S
+ ource: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+DTSTAMP:20261202T204840Z
+UID:static-rs-0d9e6ae049f619@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 543 Finance (Sec 2)
+DTSTART;TZID=America/Chicago:20270303T181500
+DTEND;TZID=America/Chicago:20270303T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-394f0d95ffed52@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Guttman-Kenney\, Benedict. Room TBD in 
+ the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+DTSTAMP:20261202T204840Z
+UID:static-rs-d4469393945eed@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 580 Marketing (Sec 2)
+DTSTART;TZID=America/Chicago:20270308T181500
+DTEND;TZID=America/Chicago:20270308T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-88c07fefb511e1@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Borle\, Sharad. Room TBD in the PDF. (S
+ ource: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+DTSTAMP:20261202T204840Z
+UID:static-rs-93225295fd0c65@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 543 Finance (Sec 2)
+DTSTART;TZID=America/Chicago:20270310T181500
+DTEND;TZID=America/Chicago:20270310T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-ad956caf29d8f3@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Guttman-Kenney\, Benedict. Room TBD in 
+ the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Intensive Learning Experience (ILE)
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270314
+DTSTAMP:20261202T204840Z
+UID:static-rs-e0dbb30aab2ea0@team15.ricesync
+SEQUENCE:0
+CATEGORIES:ILE
+DESCRIPTION:Intensive Learning Experience. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+DTSTAMP:20261202T204840Z
+UID:static-rs-268dfd619b1936@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 580 Marketing (Sec 2)
+DTSTART;TZID=America/Chicago:20270322T181500
+DTEND;TZID=America/Chicago:20270322T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-9a4ccd5170ce10@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Borle\, Sharad. Room TBD in the PDF. (S
+ ource: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+DTSTAMP:20261202T204840Z
+UID:static-rs-6476e3e6995fc0@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 543 Finance (Sec 2)
+DTSTART;TZID=America/Chicago:20270324T181500
+DTEND;TZID=America/Chicago:20270324T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-efcba742897f00@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Guttman-Kenney\, Benedict. Room TBD in 
+ the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Communications Workshop (half day)
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+DTSTAMP:20261202T204840Z
+UID:static-rs-97a334622e9036@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Communications workshop
+DESCRIPTION:Red-outlined date on the Academic Calendar. Footnote 2: three 
+ half-day workshops in spring of year 1\, with online option\; times not gi
+ ven. [Date/details unverified - see PDF] (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+DTSTAMP:20261202T204840Z
+UID:static-rs-d124face102c45@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 502 Managerial Accounting (Sec 2)
+DTSTART;TZID=America/Chicago:20270329T181500
+DTEND;TZID=America/Chicago:20270329T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-0b4467b145d0dd@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Sivaramakrishnan\, Konduru. Room TBD in
+  the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+DTSTAMP:20261202T204840Z
+UID:static-rs-9926578e6a0965@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 543 Finance (Sec 2)
+DTSTART;TZID=America/Chicago:20270331T181500
+DTEND;TZID=America/Chicago:20270331T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-1e9de2f408659b@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Guttman-Kenney\, Benedict. Room TBD in 
+ the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Communications Workshop (half day)
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+DTSTAMP:20261202T204840Z
+UID:static-rs-a49e333c8ec4bf@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Communications workshop
+DESCRIPTION:Red-outlined date on the Academic Calendar. Footnote 2: three 
+ half-day workshops in spring of year 1\, with online option\; times not gi
+ ven. [Date/details unverified - see PDF] (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+DTSTAMP:20261202T204840Z
+UID:static-rs-1bb8a9e743a19a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 502 Managerial Accounting (Sec 2)
+DTSTART;TZID=America/Chicago:20270405T181500
+DTEND;TZID=America/Chicago:20270405T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-d0ebe1e34512a2@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Sivaramakrishnan\, Konduru. Room TBD in
+  the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+DTSTAMP:20261202T204840Z
+UID:static-rs-db1bdcab61b3ae@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 543 Finance (Sec 2)
+DTSTART;TZID=America/Chicago:20270407T181500
+DTEND;TZID=America/Chicago:20270407T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-15a1c4f380e2d7@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Guttman-Kenney\, Benedict. Room TBD in 
+ the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+DTSTAMP:20261202T204840Z
+UID:static-rs-f8ad8c25186d5a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 502 Managerial Accounting (Sec 2)
+DTSTART;TZID=America/Chicago:20270412T181500
+DTEND;TZID=America/Chicago:20270412T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-459ade40d49140@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Sivaramakrishnan\, Konduru. Room TBD in
+  the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+DTSTAMP:20261202T204840Z
+UID:static-rs-d785de5c312576@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 543 Finance (Sec 2)
+DTSTART;TZID=America/Chicago:20270414T181500
+DTEND;TZID=America/Chicago:20270414T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-34661831dc125a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Guttman-Kenney\, Benedict. Room TBD in 
+ the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+DTSTAMP:20261202T204840Z
+UID:static-rs-475dd1535bd306@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 502 Managerial Accounting (Sec 2)
+DTSTART;TZID=America/Chicago:20270419T181500
+DTEND;TZID=America/Chicago:20270419T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-55c3730be8a496@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Sivaramakrishnan\, Konduru. Room TBD in
+  the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+DTSTAMP:20261202T204840Z
+UID:static-rs-74d7223ace8b38@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 543 Finance (Sec 2)
+DTSTART;TZID=America/Chicago:20270421T181500
+DTEND;TZID=America/Chicago:20270421T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-3e88c2462a7a79@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Guttman-Kenney\, Benedict. Room TBD in 
+ the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Intensive Learning Experience (ILE)
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270425
+DTSTAMP:20261202T204840Z
+UID:static-rs-616871122b58a7@team15.ricesync
+SEQUENCE:0
+CATEGORIES:ILE
+DESCRIPTION:Intensive Learning Experience. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 798 Strategic Management Simulation
+DTSTART;TZID=America/Chicago:20270423T073000
+DTEND;TZID=America/Chicago:20270423T183000
+DTSTAMP:20261202T204840Z
+UID:static-rs-1b792858ef3655@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Instructor: Windsor\, Duane. Fri/Sat intensive. (Source: PMBAE
+  2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 798 Strategic Management Simulation
+DTSTART;TZID=America/Chicago:20270424T073000
+DTEND;TZID=America/Chicago:20270424T183000
+DTSTAMP:20261202T204840Z
+UID:static-rs-e9bed10dbcbe82@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Instructor: Windsor\, Duane. Fri/Sat intensive. (Source: PMBAE
+  2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+DTSTAMP:20261202T204840Z
+UID:static-rs-d73c0990182d3b@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 502 Managerial Accounting (Sec 2)
+DTSTART;TZID=America/Chicago:20270426T181500
+DTEND;TZID=America/Chicago:20270426T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-c7ab9eacc75f9d@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Sivaramakrishnan\, Konduru. Room TBD in
+  the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+DTSTAMP:20261202T204840Z
+UID:static-rs-f14c8504290590@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 543 Finance (Sec 2)
+DTSTART;TZID=America/Chicago:20270428T181500
+DTEND;TZID=America/Chicago:20270428T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-d34602c01eb09d@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Guttman-Kenney\, Benedict. Room TBD in 
+ the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+DTSTAMP:20261202T204840Z
+UID:static-rs-deddfb3314ba01@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 502 Managerial Accounting (Sec 2)
+DTSTART;TZID=America/Chicago:20270503T181500
+DTEND;TZID=America/Chicago:20270503T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-af7e7a9c595936@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Sivaramakrishnan\, Konduru. Room TBD in
+  the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+DTSTAMP:20261202T204840Z
+UID:static-rs-ec39f4cd5c8f8e@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MGMP 543 Finance (Sec 2)
+DTSTART;TZID=America/Chicago:20270505T181500
+DTEND;TZID=America/Chicago:20270505T213000
+DTSTAMP:20261202T204840Z
+UID:static-rs-0a71de3009443d@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class
+DESCRIPTION:Section 2. Instructor: Guttman-Kenney\, Benedict. Room TBD in 
+ the PDF. (Source: PMBAE 2028 Spring 27 core schedule.pdf)
+LAST-MODIFIED:20261202T204840Z
+LOCATION:Room TBD
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Intensive Learning Experience (ILE)
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270509
+DTSTAMP:20261202T204840Z
+UID:static-rs-06588982d2f207@team15.ricesync
+SEQUENCE:0
+CATEGORIES:ILE
+DESCRIPTION:Intensive Learning Experience. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+DTSTAMP:20261202T204840Z
+UID:static-rs-71612de1530277@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Intensive Learning Experience (ILE)
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270523
+DTSTAMP:20261202T204840Z
+UID:static-rs-a6299d334677ae@team15.ricesync
+SEQUENCE:0
+CATEGORIES:ILE
+DESCRIPTION:Intensive Learning Experience. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semester end
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+DTSTAMP:20261202T204840Z
+UID:static-rs-4477a1a9c31504@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Semester end
+DESCRIPTION: (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: Memorial Day
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+DTSTAMP:20261202T204840Z
+UID:static-rs-02c130fc6465d2@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Online electives
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+DTSTAMP:20261202T204840Z
+UID:static-rs-4d62f50a7f3932@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Online electives
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Online electives
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+DTSTAMP:20261202T204840Z
+UID:static-rs-7194717316f2f8@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Online electives
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Online electives
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+DTSTAMP:20261202T204840Z
+UID:static-rs-5493b76cf89d3e@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Online electives
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: Juneteenth
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+DTSTAMP:20261202T204840Z
+UID:static-rs-8aace22aac93c3@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Online electives
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+DTSTAMP:20261202T204840Z
+UID:static-rs-9ffb0643a0c9aa@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Online electives
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Online electives
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+DTSTAMP:20261202T204840Z
+UID:static-rs-ae9e6d6f64745f@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Online electives
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: Independence Day
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270706
+DTSTAMP:20261202T204840Z
+UID:static-rs-3e9c3529c1ec4c@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Term 0 electives
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+DTSTAMP:20261202T204840Z
+UID:static-rs-2ab16f0e83e26c@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Term 0 electives
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Term 0 electives
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+DTSTAMP:20261202T204840Z
+UID:static-rs-a500bd82148860@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Term 0 electives
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Term 0 electives
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+DTSTAMP:20261202T204840Z
+UID:static-rs-a47a21858de1fe@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Term 0 electives
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Term 0 electives
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+DTSTAMP:20261202T204840Z
+UID:static-rs-2c4821b44f2627@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Term 0 electives
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Term 0 electives
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+DTSTAMP:20261202T204840Z
+UID:static-rs-2398ef754e2b62@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Term 0 electives
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Term 0 electives
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+DTSTAMP:20261202T204840Z
+UID:static-rs-93a909e3dce057@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Term 0 electives
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+DTSTAMP:20261202T204840Z
+UID:static-rs-ebd39546c75fae@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+DTSTAMP:20261202T204840Z
+UID:static-rs-6ce1847295c367@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+DTSTAMP:20261202T204840Z
+UID:static-rs-c1d1c6d8d31400@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+DTSTAMP:20261202T204840Z
+UID:static-rs-bc41e274f68ea0@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+DTSTAMP:20261202T204840Z
+UID:static-rs-ff57f12c222e95@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+DTSTAMP:20261202T204840Z
+UID:static-rs-b499ba143b2b0d@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: Labor Day
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+DTSTAMP:20261202T204840Z
+UID:static-rs-1d48457d40acb4@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+DTSTAMP:20261202T204840Z
+UID:static-rs-0718b1ab72d719@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+DTSTAMP:20261202T204840Z
+UID:static-rs-2cc9c6a06fcccc@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+DTSTAMP:20261202T204840Z
+UID:static-rs-1ad84ecc71e8f8@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+DTSTAMP:20261202T204840Z
+UID:static-rs-0b20f0ea56ded4@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+DTSTAMP:20261202T204840Z
+UID:static-rs-e89471f909acba@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Intensive Learning Experience (ILE)
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270919
+DTSTAMP:20261202T204840Z
+UID:static-rs-2cd28f7e19c82a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:ILE
+DESCRIPTION:Intensive Learning Experience. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+DTSTAMP:20261202T204840Z
+UID:static-rs-d2a5320971606f@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+DTSTAMP:20261202T204840Z
+UID:static-rs-4347e0a9fb4a0a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+DTSTAMP:20261202T204840Z
+UID:static-rs-cdeff7b14a1ceb@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+DTSTAMP:20261202T204840Z
+UID:static-rs-9fc8fd98da8010@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+DTSTAMP:20261202T204840Z
+UID:static-rs-3b0464a2fd9603@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+DTSTAMP:20261202T204840Z
+UID:static-rs-5d74a04e4367a5@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+DTSTAMP:20261202T204840Z
+UID:static-rs-76aaf8c203e7da@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+DTSTAMP:20261202T204840Z
+UID:static-rs-b9c60392eeeb43@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Custom core
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+DTSTAMP:20261202T204840Z
+UID:static-rs-80cf77bebf7088@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Custom core
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Custom core
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+DTSTAMP:20261202T204840Z
+UID:static-rs-23b947a93d7c01@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Custom core
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Custom core
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+DTSTAMP:20261202T204840Z
+UID:static-rs-2b4ebd40f33f69@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Custom core
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Custom core
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+DTSTAMP:20261202T204840Z
+UID:static-rs-537ab120101b59@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Custom core
+DESCRIPTION:Summer/Year-2 electives are 'for illustration' per the PDF not
+ es (footnote 3). [Date/details unverified - see PDF] (Source: Academic Cal
+ endar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+DTSTAMP:20261202T204840Z
+UID:static-rs-8a2d6f8764b436@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+DTSTAMP:20261202T204840Z
+UID:static-rs-a513d5fd7f0d2b@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+DTSTAMP:20261202T204840Z
+UID:static-rs-12d744d24fb9cf@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+DTSTAMP:20261202T204840Z
+UID:static-rs-4ba5314f28200a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+DTSTAMP:20261202T204840Z
+UID:static-rs-4e999c77704602@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+DTSTAMP:20261202T204840Z
+UID:static-rs-e50337ad73a11e@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+DTSTAMP:20261202T204840Z
+UID:static-rs-4f6ed0445e6054@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+DTSTAMP:20261202T204840Z
+UID:static-rs-6e330dc00f6004@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+DTSTAMP:20261202T204840Z
+UID:static-rs-a83558545f10da@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+DTSTAMP:20261202T204840Z
+UID:static-rs-f719b67722ef61@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+DTSTAMP:20261202T204840Z
+UID:static-rs-df82b77d44f08e@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+DTSTAMP:20261202T204840Z
+UID:static-rs-c9e2f00251593f@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+DTSTAMP:20261202T204840Z
+UID:static-rs-83e30423fed0ac@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+DTSTAMP:20261202T204840Z
+UID:static-rs-9279fe70327eac@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: Thanksgiving break
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271127
+DTSTAMP:20261202T204840Z
+UID:static-rs-59db0de5f05a05@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+DTSTAMP:20261202T204840Z
+UID:static-rs-4006865e1fecd1@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+DTSTAMP:20261202T204840Z
+UID:static-rs-821552473fa9c6@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+DTSTAMP:20261202T204840Z
+UID:static-rs-1632116ea30628@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Optional global elective
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+DTSTAMP:20261202T204840Z
+UID:static-rs-5b64927338102e@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Optional global elective
+DESCRIPTION:Dates subject to change\; destination revealed in April of Yea
+ r 2 (footnote 4). [Date/details unverified - see PDF] (Source: Academic Ca
+ lendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semester end
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+DTSTAMP:20261202T204840Z
+UID:static-rs-9b959e275193f8@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Semester end
+DESCRIPTION: (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Optional global elective
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271219
+DTSTAMP:20261202T204840Z
+UID:static-rs-89c966c25da16d@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Optional global elective
+DESCRIPTION:Dates subject to change\; destination revealed in April of Yea
+ r 2 (footnote 4). [Date/details unverified - see PDF] (Source: Academic Ca
+ lendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: Christmas Day
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+DTSTAMP:20261202T204840Z
+UID:static-rs-0db8573ed0aa7f@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: Winter recess
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20280101
+DTSTAMP:20261202T204840Z
+UID:static-rs-5c83841150dd7c@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: New Year's Day
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+DTSTAMP:20261202T204840Z
+UID:static-rs-455e31e13fec50@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:University closed: Martin Luther King Jr. Day
+DTSTART;VALUE=DATE:20280117
+DTEND;VALUE=DATE:20280118
+DTSTAMP:20261202T204840Z
+UID:static-rs-bc40cd3a62456a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Holiday / closed
+DESCRIPTION:From the Academic Calendar (red cells). (Source: Academic Cale
+ ndar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280118
+DTEND;VALUE=DATE:20280119
+DTSTAMP:20261202T204840Z
+UID:static-rs-86ce365d9f49ac@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+DTSTAMP:20261202T204840Z
+UID:static-rs-ddcb28ab299464@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Global Field Experience (GFE)
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+DTSTAMP:20261202T204840Z
+UID:static-rs-d98a300e5c0288@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Global field experience
+DESCRIPTION:Thursday GFE pre-travel dates are mandatory class meetings 6:1
+ 5-9:30 pm (footnote 5). (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280202
+DTSTAMP:20261202T204840Z
+UID:static-rs-65351171fbc88a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280202
+DTEND;VALUE=DATE:20280203
+DTSTAMP:20261202T204840Z
+UID:static-rs-ae446512f32b8f@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280207
+DTEND;VALUE=DATE:20280208
+DTSTAMP:20261202T204840Z
+UID:static-rs-b92c93a0fd59c1@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280208
+DTEND;VALUE=DATE:20280209
+DTSTAMP:20261202T204840Z
+UID:static-rs-fbf6396d7631b8@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+DTSTAMP:20261202T204840Z
+UID:static-rs-b5766b05108b6a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280214
+DTEND;VALUE=DATE:20280215
+DTSTAMP:20261202T204840Z
+UID:static-rs-6a9456cf896b79@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280215
+DTEND;VALUE=DATE:20280216
+DTSTAMP:20261202T204840Z
+UID:static-rs-e999b51ccbb50f@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280216
+DTEND;VALUE=DATE:20280217
+DTSTAMP:20261202T204840Z
+UID:static-rs-efe66092b1e3af@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280221
+DTEND;VALUE=DATE:20280222
+DTSTAMP:20261202T204840Z
+UID:static-rs-a31380bfbe0a6d@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280222
+DTEND;VALUE=DATE:20280223
+DTSTAMP:20261202T204840Z
+UID:static-rs-17f1406e9ef20a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280223
+DTEND;VALUE=DATE:20280224
+DTSTAMP:20261202T204840Z
+UID:static-rs-6212c4debff9e2@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Global Field Experience (GFE)
+DTSTART;VALUE=DATE:20280224
+DTEND;VALUE=DATE:20280225
+DTSTAMP:20261202T204840Z
+UID:static-rs-e12f97d1efca4d@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Global field experience
+DESCRIPTION:Thursday GFE pre-travel dates are mandatory class meetings 6:1
+ 5-9:30 pm (footnote 5). (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Global Field Experience (GFE)
+DTSTART;VALUE=DATE:20280304
+DTEND;VALUE=DATE:20280312
+DTSTAMP:20261202T204840Z
+UID:static-rs-994e0472e89671@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Global field experience
+DESCRIPTION:GFE travel dates. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280313
+DTEND;VALUE=DATE:20280314
+DTSTAMP:20261202T204840Z
+UID:static-rs-b4e94a22483502@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280315
+DTEND;VALUE=DATE:20280316
+DTSTAMP:20261202T204840Z
+UID:static-rs-9d81e3fe7919ce@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280320
+DTEND;VALUE=DATE:20280321
+DTSTAMP:20261202T204840Z
+UID:static-rs-20e48c2104555b@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280322
+DTEND;VALUE=DATE:20280323
+DTSTAMP:20261202T204840Z
+UID:static-rs-7ac4cbac446b0c@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280403
+DTEND;VALUE=DATE:20280404
+DTSTAMP:20261202T204840Z
+UID:static-rs-c253c999750cc3@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280405
+DTEND;VALUE=DATE:20280406
+DTSTAMP:20261202T204840Z
+UID:static-rs-797a70d4c9929a@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Global Field Experience (GFE)
+DTSTART;VALUE=DATE:20280406
+DTEND;VALUE=DATE:20280407
+DTSTAMP:20261202T204840Z
+UID:static-rs-851168b426683c@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Global field experience
+DESCRIPTION:Thursday GFE pre-travel dates are mandatory class meetings 6:1
+ 5-9:30 pm (footnote 5). (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280410
+DTEND;VALUE=DATE:20280411
+DTSTAMP:20261202T204840Z
+UID:static-rs-6339b9ea224d34@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280412
+DTEND;VALUE=DATE:20280413
+DTSTAMP:20261202T204840Z
+UID:static-rs-255c5d01ffcddd@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+DTSTAMP:20261202T204840Z
+UID:static-rs-30ab75832a0ab8@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class day (evening classes)
+DTSTART;VALUE=DATE:20280419
+DTEND;VALUE=DATE:20280420
+DTSTAMP:20261202T204840Z
+UID:static-rs-7a14741370fa66@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Class day
+DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
+ lasses are normally 6:15-9:30 pm\; your section's day/time is in the core 
+ schedule. (Source: Academic Calendar.pdf)
+LAST-MODIFIED:20261202T204840Z
+TRANSP:TRANSPARENT
+X-RICESYNC-SOURCE:pdf
+END:VEVENT
+END:VCALENDAR
