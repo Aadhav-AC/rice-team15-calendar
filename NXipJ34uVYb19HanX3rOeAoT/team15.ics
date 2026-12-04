@@ -518,26 +518,6 @@ LAST-MODIFIED:20261202T205749Z
 X-RICESYNC-SOURCE:pdf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Due: Final Presentation Self-Assessment [MGMP 594 002]
-DTSTART;TZID=America/Chicago:20261103T175900
-DTEND;TZID=America/Chicago:20261103T175900
-DTSTAMP:20261202T204840Z
-UID:canvas-assignment-545620@team15.ricesync
-SEQUENCE:0
-CATEGORIES:Canvas due date
-DESCRIPTION:Canvas assignment/quiz/exam. Before completing the [Self-Asses
- sment form] (https://canvas.rice.edu/courses/91081/files/7784287?wrap=1)\,
-  watch your team's final presentation video three times: once without soun
- d\, once with sound but no visuals\, and once with both sound and visuals.
-  Reflect on your presentation. How\, if at all\, have your skills improved
-  since your benchmark presentation? Upload your file below. Use the follow
- ing naming convention: "Last Name_First Name_SA_Final Presentation"
-LAST-MODIFIED:20261202T204840Z
-URL:https://canvas.rice.edu/calendar?include_contexts=course_91081&month=1
- 1&year=2026#assignment_545620
-X-RICESYNC-SOURCE:canvas
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Due: Practice Midterm [MGMP 595002]
 DTSTART;TZID=America/Chicago:20261104T170000
 DTEND;TZID=America/Chicago:20261104T170000
