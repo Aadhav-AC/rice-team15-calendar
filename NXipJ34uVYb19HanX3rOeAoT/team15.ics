@@ -518,20 +518,6 @@ LAST-MODIFIED:20261202T205749Z
 X-RICESYNC-SOURCE:pdf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Due: Practice Midterm [MGMP 595002]
-DTSTART;TZID=America/Chicago:20261104T170000
-DTEND;TZID=America/Chicago:20261104T170000
-DTSTAMP:20261202T204840Z
-UID:canvas-assignment-551128@team15.ricesync
-SEQUENCE:0
-CATEGORIES:Canvas due date
-DESCRIPTION:Canvas assignment/quiz/exam.
-LAST-MODIFIED:20261202T204840Z
-URL:https://canvas.rice.edu/calendar?include_contexts=course_93846&month=1
- 1&year=2026#assignment_551128
-X-RICESYNC-SOURCE:canvas
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Class day (evening classes)
 DTSTART;TZID=America/Chicago:20261104T181500
 DTEND;TZID=America/Chicago:20261104T213000
@@ -546,22 +532,6 @@ DESCRIPTION:Standard class day per the Academic Calendar (blue). Evening c
  see PDF] (Source: Academic Calendar.pdf)
 LAST-MODIFIED:20261202T205749Z
 X-RICESYNC-SOURCE:pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Due: Week 7 Quiz [MGMP 595002]
-DTSTART;TZID=America/Chicago:20261104T220000
-DTEND;TZID=America/Chicago:20261104T220000
-DTSTAMP:20261202T204840Z
-UID:canvas-assignment-551660@team15.ricesync
-SEQUENCE:0
-CATEGORIES:Canvas due date
-DESCRIPTION:Canvas assignment/quiz/exam. Use the pdf file Quiz_7_Multiple_
- Regression.pdf for this quiz. (Go to Week-by-Week > Week_07 > Quiz_7.) You
- r answers to some questions in the pdf file are not collected.
-LAST-MODIFIED:20261202T204840Z
-URL:https://canvas.rice.edu/calendar?include_contexts=course_93846&month=1
- 1&year=2026#assignment_551660
-X-RICESYNC-SOURCE:canvas
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Midterm [MGMP 595002]
