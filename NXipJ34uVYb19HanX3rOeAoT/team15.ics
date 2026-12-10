@@ -974,6 +974,20 @@ LOCATION:Room TBD
 X-RICESYNC-SOURCE:pdf
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:BAT Case [MGMP 574 001/002]
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261210T060006Z
+UID:canvas-assignment-558649@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Canvas due date
+DESCRIPTION:Canvas assignment/quiz/exam.
+LAST-MODIFIED:20261210T060006Z
+URL:https://canvas.rice.edu/calendar?include_contexts=course_96093&month=0
+ 1&year=2027#assignment_558649
+X-RICESYNC-SOURCE:canvas
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:MGMP 574 Operations Management
 DTSTART;TZID=America/Chicago:20270127T181500
 DTEND;TZID=America/Chicago:20270127T213000
@@ -1042,6 +1056,27 @@ DESCRIPTION:Section 2. Instructor: Borle\, Sharad. Room TBD in the PDF. (S
 LAST-MODIFIED:20261202T211440Z
 LOCATION:Room TBD
 X-RICESYNC-SOURCE:pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Goal Assignment [MGMP 574 001/002]
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+DTSTAMP:20261210T060006Z
+UID:canvas-assignment-558660@team15.ricesync
+SEQUENCE:0
+CATEGORIES:Canvas due date
+DESCRIPTION:Canvas assignment/quiz/exam. The Goal Reading Assignment (25%)
+ : You should start reading the book on the first week of classes. As you r
+ ead the book\, write down the main ideas that you find striking. I expect 
+ you to summarize three main ideas you got from the book and indicate if an
+ d how these ideas could be used in some business context. You will submit 
+ one report per team\, which should not exceed 5 pages of text (excluding f
+ igures\, double spaced\, 12-point font). This is an unstructured assignmen
+ t by design. I want you ...
+LAST-MODIFIED:20261210T060006Z
+URL:https://canvas.rice.edu/calendar?include_contexts=course_96093&month=0
+ 2&year=2027#assignment_558660
+X-RICESYNC-SOURCE:canvas
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MGMP 574 Operations Management
